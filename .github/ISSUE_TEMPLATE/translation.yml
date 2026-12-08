@@ -1,0 +1,64 @@
+name: Translation
+description: Translate the MeshCore Bot add-on into your language, or improve a translation
+title: "Translation: <language>"
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping! The add-on speaks **nl, en, de, fr, da and es** now. A new language or corrections to one of these are both welcome. Every translator is named, with a link to their GitHub profile, under **Thanks** in the README.
+
+        The work is split into small parts. **Pick any part you like; you don't have to do them all.** Part 1 alone already makes the bot answer in your language, and anything you leave out stays in English.
+
+        Translate from the English files below. The links always show the newest version: open one, then use **Download raw file** (the arrow at the top right).
+
+        | Part | What | File | Texts |
+        |---|---|---|---|
+        | 1 | Replies of the bot on the mesh (most important) | [en.json](https://github.com/vipje/Meshcore-bot-for-Home-Assistant/blob/main/meshcore-bot/local_shared/local_translations/en.json) | ~900 short |
+        | 2 | Add-on options in Home Assistant | [bot en.yaml](https://github.com/vipje/Meshcore-bot-for-Home-Assistant/blob/main/meshcore-bot/translations/en.yaml), [proxy en.yaml](https://github.com/vipje/Meshcore-bot-for-Home-Assistant/blob/main/meshcore-proxy/translations/en.yaml) | ~60 |
+        | 3 | Command list | [COMMANDS.en.md](https://github.com/vipje/Meshcore-bot-for-Home-Assistant/blob/main/commands/COMMANDS.en.md) | 1 page |
+        | 4 | README | [README.md](https://github.com/vipje/Meshcore-bot-for-Home-Assistant/blob/main/README.md) | 1 page |
+        | 5 | Dashboard: main pages | [dashboard-1-main-pages.json](https://github.com/vipje/Meshcore-bot-for-Home-Assistant/blob/main/translate/dashboard-1-main-pages.json) | ~460 |
+        | 6 | Dashboard: radio and settings | [dashboard-2-radio-and-settings.json](https://github.com/vipje/Meshcore-bot-for-Home-Assistant/blob/main/translate/dashboard-2-radio-and-settings.json) | ~350 |
+        | 7 | Dashboard: feeds and warnings | [dashboard-3-feeds-and-warnings.json](https://github.com/vipje/Meshcore-bot-for-Home-Assistant/blob/main/translate/dashboard-3-feeds-and-warnings.json) | ~190 |
+        | 8 | Dashboard: add-on pages (Radar, Games, Bots, ...) | [dashboard-4-addon-pages.json](https://github.com/vipje/Meshcore-bot-for-Home-Assistant/blob/main/translate/dashboard-4-addon-pages.json) | ~520 |
+        | 9 | Dashboard: plugin cards (A) | [dashboard-5-plugin-cards-a.json](https://github.com/vipje/Meshcore-bot-for-Home-Assistant/blob/main/translate/dashboard-5-plugin-cards-a.json) | ~410 |
+        | 10 | Dashboard: plugin cards (B) | [dashboard-6-plugin-cards-b.json](https://github.com/vipje/Meshcore-bot-for-Home-Assistant/blob/main/translate/dashboard-6-plugin-cards-b.json) | ~410 |
+        | 11 | Dashboard: other texts | [dashboard-7-other.json](https://github.com/vipje/Meshcore-bot-for-Home-Assistant/blob/main/translate/dashboard-7-other.json) | ~270 |
+
+        In the dashboard files the English text is on the left; put your text in the empty `""` on the right.
+
+        A few rules:
+        - Keep words in curly brackets, like `{sender}` or `{url}`, exactly as they are.
+        - Replies of the bot go over the radio: keep them about as short as the English text.
+        - Keep command words (`wx`, `help`, `ping`) in English. Local words for commands can be added later.
+
+        Drag your files into a comment on this issue when they are ready. One part at a time is fine.
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: The language and its two-letter code, for example "Italiano (it)".
+    validations:
+      required: true
+  - type: checkboxes
+    id: parts
+    attributes:
+      label: Which parts do you plan to translate?
+      description: Change your mind later? No problem.
+      options:
+        - label: "1: Replies of the bot"
+        - label: "2: Add-on options"
+        - label: "3: Command list"
+        - label: "4: README"
+        - label: "5-11: Dashboard (say which parts in the notes)"
+  - type: input
+    id: credit
+    attributes:
+      label: Name for the Thanks list (optional)
+      description: Leave empty to be named by your GitHub name.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (optional)
+      description: Questions, or words you were not sure about.

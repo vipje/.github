@@ -20,7 +20,7 @@ body:
     id: language
     attributes:
       label: Language of the replies
-      options: ["en", "nl", "de", "fr"]
+      options: ["en", "nl", "de", "fr", "da", "es"]
   - type: textarea
     id: log
     attributes:
