@@ -6,7 +6,11 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for helping! The add-on speaks **nl, en, de, fr, da and es** now. A new language or corrections to one of these are both welcome. Every translator is named, with a link to their GitHub profile, under **Thanks** in the README.
+        Thank you for helping! The add-on speaks **nl, en, de, fr, da and es** now. A new language or corrections to one of these are both welcome.
+
+        **One issue per language.** Please check the [open translation issues](https://github.com/vipje/Meshcore-bot-for-Home-Assistant/issues?q=is%3Aissue+is%3Aopen+label%3Atranslation) first. Is your language already there? Then don't open a new one: comment in that issue, so you can agree together who translates which part.
+
+        **Credit.** As soon as your translation, or a part of it, is in the add-on, you are named in the README under **Thanks**, with the language you made and a link to your GitHub profile. For example: *Spanish translation by [Watanakas](https://github.com/Watanakas)*.
 
         The work is split into small parts. **Pick any part you like; you don't have to do them all.** Part 1 alone already makes the bot answer in your language, and anything you leave out stays in English.
 
@@ -56,7 +60,7 @@ body:
     id: credit
     attributes:
       label: Name for the Thanks list (optional)
-      description: Leave empty to be named by your GitHub name.
+      description: How you want to be named once your translation is in the add-on. Leave empty to use your GitHub name.
   - type: textarea
     id: notes
     attributes:
